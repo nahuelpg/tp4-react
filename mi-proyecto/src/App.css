@@ -1,0 +1,103 @@
+:root {
+  --bg: #0f1115;
+  --card: #181b22;
+  --text: #ffffff;
+  --muted: #a7b0c0;
+  --primary: #6ea8fe;
+  --danger: #ff6b6b;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: var(--bg);
+}
+
+.header {
+  padding: 28px 16px;
+  border-bottom: 1px solid #222633;
+  background: #11141a;
+}
+
+.container {
+  max-width: 920px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid #222633;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 6px 24px rgba(0,0,0,.25);
+}
+
+h1 { margin: 0; font-size: 28px; letter-spacing: .2px; }
+h2 { margin: 0 0 10px; font-size: 20px; }
+
+.u-row { display: grid; gap: 12px; }
+
+.input {
+  display: inline-block;
+  padding: 10px 12px;
+  border: 1px dashed #3a4254;
+  border-radius: 12px;
+  background: #0f1320;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid #2a3244;
+  border-radius: 10px;
+  background: #141824;
+  color: var(--text);
+  cursor: pointer;
+}
+.btn:hover { border-color: #3b4761; }
+.btn-danger { border-color: #5b2a2a; color: #ffb3b3; }
+.meta { color: var(--muted); font-size: 13px; }
+
+.error { color: var(--danger); font-weight: 600; margin-top: 6px; }
+
+.preview {
+  margin-top: 14px;
+  border: 1px solid #2a3142;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0f1320;
+}
+.preview img { width: 100%; display: block; }
+.caption { padding: 8px 10px; color: var(--muted); font-size: 12px; }
+
+.footer {
+  text-align: center; color: var(--muted);
+  padding: 24px 12px; border-top: 1px solid #222633;
+  margin-top: 32px;
+}
+input[type="file"]::file-selector-button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #0c66ec;   /* color de fondo */
+  color: #fff;           /* color de texto */
+  font-weight: 600;
+  cursor: pointer;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #4a86d4;   /* color al pasar el mouse */
+}
+
+
+main {
+  display: flex;
+  justify-content: center; /* centro horizontal */
+  align-items: flex-start; /* si querés que suba un poquito */
+  min-height: 70vh;        /* ocupa buena parte de la pantalla */
+}
